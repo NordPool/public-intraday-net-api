@@ -23,5 +23,8 @@ namespace Nordpool.ID.PublicApi.v1
 		/// <summary>Map of user name to user UUID relations</summary>
 		public object CompanyUsers { get; set; }
 
+		/// <summary>Map of market type (currently "XBID" and "Local") to its market configuration</summary>
+		public Dictionary<string, MarketConfiguration> MarketConfiguration { get; set; }
+
 	}
 }
